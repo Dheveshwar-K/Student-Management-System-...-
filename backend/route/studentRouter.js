@@ -9,9 +9,9 @@ const router =express.Router()
 // //  router.get("/",getStudents)
 // //  router.post("/",upload.single("file"),authMiddleware,roleMiddleWare ,validateSchema, addStudent) 
 // // admin and student can access list ... 
-// router.post("/register", registerStudent)
-// router.post("/login", loginStudent) 
-// router.get("/profile", authMiddleware, getProfile)
+router.post("/register", registerStudent)
+router.post("/login", loginStudent) 
+router.get("/profile", authMiddleware, getProfile)
 // // router.post("/",authMiddleware,roleMiddleWare,validateSchema, addStudent)
 // router.post("/",authMiddleware,roleMiddleWare("admin"), addStudent)
 // router.get("/",authMiddleware,roleMiddleWare("admin","student"),getStudents);  
