@@ -1,5 +1,5 @@
 import axios from "axios"; 
-const API_URL = "${import.meta.env.VITE_API_URL}/api/students"; 
+const API_URL = `${import.meta.env.VITE_API_URL}/api/students`; 
 
 // Get All Students 
 export const getStudents=async ()=>{
@@ -42,7 +42,10 @@ export const getProfile=async()=>{
     return response.data; 
 } 
 // Logout 
-
+export const logoutStudent = async (student) => {
+    const response = await axios.post(`${API_URL}/logout`, student, { withCredentials: true })
+    return response.data
+}
 
 
 
