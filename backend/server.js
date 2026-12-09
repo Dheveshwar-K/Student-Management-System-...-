@@ -14,7 +14,7 @@ import app from "./app.js";
 import connectDB from "./config/db.js"; 
 import socketAuth from "./middleware/socketAuth.js";
 
-const PORT=process.env.PORT ; 
+const PORT=process.env.PORT ;  
 
 
 

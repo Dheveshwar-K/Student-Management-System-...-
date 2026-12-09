@@ -1,5 +1,5 @@
 import axios from "axios"; 
-const API_URL = `${import.meta.env.VITE_API_URL}/api/students`; 
+const API_URL = `https://student-management-system-oekw.onrender.com/api/students`; 
 
 // Get All Students 
 export const getStudents=async ()=>{

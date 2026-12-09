@@ -1,10 +1,7 @@
-import {io} from "socket.io-client"; 
+import { io } from "socket.io-client";
 
-// Connect React to backend 
-const socket =io("import.meta.env.VITE_URL",{
-    withCredentials:true, 
-    autoConnect:false // Should connect automatically when reconnected ... 
-}) 
-
+export const socket = io("https://student-management-system-oekw.onrender.com", {
+  withCredentials: true,
+});
 export default socket;  
 
