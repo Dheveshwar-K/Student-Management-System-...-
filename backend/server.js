@@ -14,7 +14,7 @@ import app from "./app.js";
 import connectDB from "./config/db.js"; 
 import socketAuth from "./middleware/socketAuth.js";
 
-const PORT=process.env.PORT ;  
+const PORT=process.env.PORT || 5000;  
 
 
 
@@ -26,7 +26,8 @@ const io=new Server(server,{
         origin:[
             // "http://localhost:5173",
             // "http://localhost:5174"
-            process.env.CLIENT_URL 
+            // process.env.CLIENT_URL 
+            "https://student-management-system-oekw.onrender.com"
         ],
         credentials:true 
     }

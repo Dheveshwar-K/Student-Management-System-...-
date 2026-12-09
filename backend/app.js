@@ -56,10 +56,10 @@ app.get("/health",(req,res)=>{
         message:"Backend is running ... "
     })
 })
-app.use(cors({
-    origin:process.env.CLIENT_URL,
-    credentials:true
-}))
+// app.use(cors({
+//     origin:process.env.CLIENT_URL,
+//     credentials:true
+// }))
 
 
 app.get("/api/test",(req,res,next)=>{
