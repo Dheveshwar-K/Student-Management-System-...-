@@ -11,10 +11,26 @@ const app = express();
 //app.use(cors({
    // origin:"http://localhost:5173"
 //}))
+const allowedOrigins = [
+  "http://localhost:5173",
+  "https://student-management-system-tawny-nine.vercel.app",
+  process.env.CLIENT_URL?.replace(/\/$/, ""),
+].filter(Boolean);
+
 app.use(cors({
-    origin: ["http://localhost:5173","https://student-management-system-tawny-nine.vercel.app"]
-    ,credentials: true
-}));  
+  origin: (origin, callback) => {
+    if (
+      !origin ||
+      allowedOrigins.includes(origin) ||
+      /^https:\/\/student-management-system-[a-z0-9-]+\.vercel\.app$/.test(origin)
+    ) {
+      callback(null, true);
+    } else {
+      callback(new Error(`Not allowed by CORS: ${origin}`));
+    }
+  },
+  credentials: true,
+}));
 //read json data from request body 
 app.use(express.json()); 
 app.use("/api/ai",aiRouter); 
