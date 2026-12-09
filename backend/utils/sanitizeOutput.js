@@ -7,4 +7,4 @@ const sanitizeOutput = (text) => {
   }).trim(); 
 }
 
-export default sanitizeOutput;
+export default sanitizeOutput; 

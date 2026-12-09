@@ -34,6 +34,16 @@ app.get("/api/student", (req,res)=>{
     })
 })
 
+app.get("/health",(req,res)=>{
+    res.status(200).json({
+        success:true,
+        message:"Backend is running ... "
+    })
+})
+app.use(cors({
+    origin:process.env.CLIENT_URL,
+    credentials:true
+}))
 
 
 app.get("/api/test",(req,res,next)=>{
@@ -41,5 +51,7 @@ app.get("/api/test",(req,res,next)=>{
 }) 
 
 app.use(errorHandler)
+
+
 
 export default app 

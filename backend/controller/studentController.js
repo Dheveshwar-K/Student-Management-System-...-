@@ -101,7 +101,7 @@ export const updateStudent = async (req, res) => {
       studentId : student._id
     }) 
 
-  res.status(200).json(student);
+  res.status(200).json(student); 
   } catch (err) { 
     logger.error("error in delete student",{
      error:err.message ,
@@ -199,8 +199,8 @@ export const loginStudent = async (req,res) => {
     //Store token in HTTPOnly cookie
     res.cookie("token", token, {
       httpOnly: true,
-      secure: process.env.NODE_ENV === "production",
-      sameSite: "lax",
+      secure: "none",
+      sameSite: "lax", 
       maxAge: 24 * 60 * 60 * 1000 // 1 day
     })
 

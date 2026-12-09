@@ -1,1 +1,97 @@
 {"email":"dheveshwar300@gmail.com","level":"info","message":"Student logged in","studentId":"6b10f521d45e71c70c1e9df7","timestamp":"2026-12-07T09:38:55.945Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T09:33:52.079Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T09:58:39.102Z"}
+{"email":"pratho@gmai.com","error":"Illegal arguments: undefined, number","level":"error","message":"Error adding student","timestamp":"2026-12-08T09:58:39.128Z"}
+{"email":"pratho@gmai.com","error":"Illegal arguments: undefined, number","level":"error","message":"Error adding student","timestamp":"2026-12-08T09:58:39.137Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T10:00:18.856Z"}
+{"email":"pratho@gmai.com","error":"Illegal arguments: undefined, number","level":"error","message":"Error adding student","timestamp":"2026-12-08T10:00:18.877Z"}
+{"level":"info","message":"Student Added","studentId":"6b17d5323f2af8e7617d8bd7","timestamp":"2026-12-08T10:00:18.978Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T10:01:19.825Z"}
+{"email":"pratho@gmai.com","error":"Illegal arguments: undefined, number","level":"error","message":"Error adding student","timestamp":"2026-12-08T10:01:19.848Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T10:01:44.486Z"}
+{"email":"pratho@gmai.com","error":"Illegal arguments: undefined, number","level":"error","message":"Error adding student","timestamp":"2026-12-08T10:01:44.510Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T10:08:52.533Z"}
+{"email":"pratho@gmai.com","error":"Illegal arguments: undefined, number","level":"error","message":"Error adding student","timestamp":"2026-12-08T10:08:52.570Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T10:12:04.360Z"}
+{"email":"pratho@gmai.com","error":"Illegal arguments: undefined, number","level":"error","message":"Error adding student","timestamp":"2026-12-08T10:12:04.382Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T10:20:47.993Z"}
+{"level":"info","message":"Student Added","studentId":"6b17da001b7f8b892fb61f22","timestamp":"2026-12-08T10:20:48.094Z"}
+{"level":"info","message":"Student Added","studentId":"6b17da001b7f8b892fb61f23","timestamp":"2026-12-08T10:20:48.171Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T10:23:00.457Z"}
+{"level":"info","message":"Student Added","studentId":"6b17da846d8c0ca663904226","timestamp":"2026-12-08T10:23:00.606Z"}
+{"level":"info","message":"Student Added","studentId":"6b17da846d8c0ca663904227","timestamp":"2026-12-08T10:23:00.716Z"}
+{"level":"info","message":"Student Updated","studentId":"6b17da846d8c0ca663904227","timestamp":"2026-12-08T10:23:00.734Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T10:23:37.782Z"}
+{"level":"info","message":"Student Added","studentId":"6b17daa98c377890f705ee8c","timestamp":"2026-12-08T10:23:37.882Z"}
+{"level":"info","message":"Student Added","studentId":"6b17daa98c377890f705ee8d","timestamp":"2026-12-08T10:23:37.956Z"}
+{"level":"info","message":"Student Updated","studentId":"6b17daa98c377890f705ee8d","timestamp":"2026-12-08T10:23:37.964Z"}
+{"email":"pratho@gmai.com","error":"Operation `students.insertOne()` buffering timed out after 10000ms","level":"error","message":"Error adding student","timestamp":"2026-12-08T10:29:48.421Z"}
+{"email":"pratho@gmail.com","error":"Operation `students.insertOne()` buffering timed out after 10000ms","level":"error","message":"Error adding student","timestamp":"2026-12-08T10:29:53.439Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T10:34:40.527Z"}
+{"level":"info","message":"Student Added","studentId":"6b17dd40cc646d82c274ecc3","timestamp":"2026-12-08T10:34:40.678Z"}
+{"level":"info","message":"Student Added","studentId":"6b17dd40cc646d82c274ecc4","timestamp":"2026-12-08T10:34:40.770Z"}
+{"level":"info","message":"Student Updated","studentId":"6b17dd40cc646d82c274ecc4","timestamp":"2026-12-08T10:34:40.778Z"}
+{"level":"info","message":"Student Added","studentId":"6b17dd40cc646d82c274ecc5","timestamp":"2026-12-08T10:34:40.856Z"}
+{"level":"info","message":"Student Deleted","studentId":"6b17dd40cc646d82c274ecc5","timestamp":"2026-12-08T10:34:40.863Z"}
+{"email":"pratho@gmai.com","error":"Operation `students.insertOne()` buffering timed out after 10000ms","level":"error","message":"Error adding student","timestamp":"2026-12-08T10:35:18.109Z"}
+{"email":"pratho@gmail.com","error":"Operation `students.insertOne()` buffering timed out after 10000ms","level":"error","message":"Error adding student","timestamp":"2026-12-08T10:35:23.088Z"}
+{"email":"pratho@gmail.com","error":"Operation `students.insertOne()` buffering timed out after 10000ms","level":"error","message":"Error adding student","timestamp":"2026-12-08T10:35:28.133Z"}
+{"email":"pratho@gmai.com","error":"Operation `students.insertOne()` buffering timed out after 10000ms","level":"error","message":"Error adding student","timestamp":"2026-12-08T10:44:50.443Z"}
+{"email":"pratho@gmail.com","error":"Operation `students.insertOne()` buffering timed out after 10000ms","level":"error","message":"Error adding student","timestamp":"2026-12-08T10:44:55.495Z"}
+{"email":"pratho@gmail.com","error":"Operation `students.insertOne()` buffering timed out after 10000ms","level":"error","message":"Error adding student","timestamp":"2026-12-08T10:45:00.448Z"}
+{"email":"pratho@gmai.com","error":"Operation `students.insertOne()` buffering timed out after 10000ms","level":"error","message":"Error adding student","timestamp":"2026-12-08T11:42:01.771Z"}
+{"email":"pratho@gmail.com","error":"Operation `students.insertOne()` buffering timed out after 10000ms","level":"error","message":"Error adding student","timestamp":"2026-12-08T11:42:06.779Z"}
+{"email":"pratho@gmail.com","error":"Operation `students.insertOne()` buffering timed out after 10000ms","level":"error","message":"Error adding student","timestamp":"2026-12-08T11:42:11.716Z"}
+{"level":"info","message":"Student Added","studentId":"6b17eee9a088db4b07843b26","timestamp":"2026-12-08T11:50:02.058Z"}
+{"level":"info","message":"Student Added","studentId":"6b17ef07a088db4b07843b27","timestamp":"2026-12-08T11:50:31.954Z"}
+{"level":"info","message":"Student Added","studentId":"6b17f0458f18024f009a2589","timestamp":"2026-12-08T11:55:50.493Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T11:59:00.769Z"}
+{"level":"info","message":"Student Added","studentId":"6b17f104a201b818099e9956","timestamp":"2026-12-08T11:59:00.969Z"}
+{"level":"info","message":"Student Added","studentId":"6b17f105a201b818099e9957","timestamp":"2026-12-08T11:59:01.170Z"}
+{"email":"nam@gmail.com","error":"Plan executor error during findAndModify :: caused by :: E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"nam@gmail.com\" }","level":"error","message":"error in delete student","timestamp":"2026-12-08T11:59:01.261Z"}
+{"email":"Thia@gmail.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"thia@gmail.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T11:59:01.490Z"}
+{"email":"viswa@gmai.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"viswa@gmai.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T12:01:35.487Z"}
+{"email":"prabha@gmail.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"prabha@gmail.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T12:01:35.810Z"}
+{"level":"info","message":"Student Added","studentId":"6b17f19fb9b0623d04811506","timestamp":"2026-12-08T12:01:36.231Z"}
+{"level":"info","message":"Student Deleted","studentId":"6b17f19fb9b0623d04811506","timestamp":"2026-12-08T12:01:36.434Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T12:06:52.952Z"}
+{"email":"viswa@gmail.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"viswa@gmail.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T12:06:53.152Z"}
+{"email":"prabha@gmail.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"prabha@gmail.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T12:06:53.307Z"}
+{"email":"Thia@gmail.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"thia@gmail.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T12:06:53.552Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T12:08:42.964Z"}
+{"email":"Viswa@gmail.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"viswa@gmail.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T12:08:43.169Z"}
+{"email":"Prabha@gmail.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"prabha@gmail.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T12:08:43.435Z"}
+{"level":"info","message":"Student Added","studentId":"6b17f34bd6cb6dbc2dff67a8","timestamp":"2026-12-08T12:08:43.668Z"}
+{"level":"info","message":"Student Deleted","studentId":"6b17f34bd6cb6dbc2dff67a8","timestamp":"2026-12-08T12:08:43.795Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T12:11:50.322Z"}
+{"level":"info","message":"Student Added","studentId":"6b17f40613583ae8c0d48d61","timestamp":"2026-12-08T12:11:50.593Z"}
+{"level":"info","message":"Student Added","studentId":"6b17f40613583ae8c0d48d62","timestamp":"2026-12-08T12:11:50.821Z"}
+{"email":"nam@gmail.com","error":"Plan executor error during findAndModify :: caused by :: E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"nam@gmail.com\" }","level":"error","message":"error in delete student","timestamp":"2026-12-08T12:11:50.952Z"}
+{"level":"info","message":"Student Added","studentId":"6b17f40713583ae8c0d48d63","timestamp":"2026-12-08T12:11:51.156Z"}
+{"level":"info","message":"Student Deleted","studentId":"6b17f40713583ae8c0d48d63","timestamp":"2026-12-08T12:11:51.346Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T12:12:51.672Z"}
+{"email":"ViswaMahesh@gmail.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"viswamahesh@gmail.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T12:12:51.995Z"}
+{"email":"Prabhu@gmail.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"prabhu@gmail.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T12:12:52.222Z"}
+{"level":"info","message":"Student Added","studentId":"6b17f44441a8bc8a5f622532","timestamp":"2026-12-08T12:12:52.479Z"}
+{"level":"info","message":"Student Deleted","studentId":"6b17f44441a8bc8a5f622532","timestamp":"2026-12-08T12:12:52.965Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T12:13:09.118Z"}
+{"email":"ViswaMahesh@gmail.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"viswamahesh@gmail.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T12:13:09.362Z"}
+{"email":"Prabhu@gmail.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"prabhu@gmail.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T12:13:09.577Z"}
+{"level":"info","message":"Student Added","studentId":"6b17f4554e6044cf307aab3d","timestamp":"2026-12-08T12:13:09.825Z"}
+{"level":"info","message":"Student Deleted","studentId":"6b17f4554e6044cf307aab3d","timestamp":"2026-12-08T12:13:10.070Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T12:16:59.214Z"}
+{"email":"ViswaMahesh@gmail.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"viswamahesh@gmail.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T12:16:59.403Z"}
+{"email":"Prabhu@gmail.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"prabhu@gmail.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T12:16:59.706Z"}
+{"level":"info","message":"Student Added","studentId":"6b17f53b9aa8d52fefd0d902","timestamp":"2026-12-08T12:16:59.922Z"}
+{"level":"info","message":"Student Deleted","studentId":"6b17f53b9aa8d52fefd0d902","timestamp":"2026-12-08T12:17:00.040Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T12:18:06.678Z"}
+{"email":"ViswaMahesh@gmail.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"viswamahesh@gmail.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T12:18:06.945Z"}
+{"email":"Prabhu@gmail.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"prabhu@gmail.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T12:18:07.260Z"}
+{"level":"info","message":"Student Added","studentId":"6b17f57fd54c9a386aafd6f0","timestamp":"2026-12-08T12:18:07.674Z"}
+{"level":"info","message":"Student Deleted","studentId":"6b17f57fd54c9a386aafd6f0","timestamp":"2026-12-08T12:18:07.838Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T12:21:14.980Z"}
+{"level":"info","message":"Student Added","studentId":"6b17f63b33669afe0e82066b","timestamp":"2026-12-08T12:21:15.304Z"}
+{"level":"info","message":"Student Added","studentId":"6b17f63b33669afe0e82066c","timestamp":"2026-12-08T12:21:15.569Z"}
+{"level":"info","message":"Student Updated","studentId":"6b17f63b33669afe0e82066c","timestamp":"2026-12-08T12:21:15.675Z"}
+{"level":"info","message":"Student Added","studentId":"6b17f63b33669afe0e82066d","timestamp":"2026-12-08T12:21:15.943Z"}
+{"level":"info","message":"Student Deleted","studentId":"6b17f63b33669afe0e82066d","timestamp":"2026-12-08T12:21:16.048Z"}
