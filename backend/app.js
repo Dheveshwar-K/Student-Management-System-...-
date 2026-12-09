@@ -12,8 +12,8 @@ const app = express();
    // origin:"http://localhost:5173"
 //}))
 app.use(cors({
-    origin: "http://localhost:5173",
-    credentials: true
+    origin: ["http://localhost:5173","https://student-management-system-tawny-nine.vercel.app"]
+    ,credentials: true
 }));  
 //read json data from request body 
 app.use(express.json()); 
