@@ -1,9 +1,8 @@
 // import { uploadToCloudinary } from "../utils/uploadToCloudinary.js";
-import Student from "../model/Student.js";
+import Student from "../model/student.js";
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
 import logger from "../utils/logger.js";
-
 // GET all students
 export const getStudents = async (req, res) => {
   try {
@@ -221,6 +220,36 @@ export const loginStudent = async (req,res) => {
   }
 }
 
+
+// Student Logout
+export const logoutStudent = async (req, res) => {
+  try {
+    res.clearCookie("token", { 
+      httpOnly: true,
+      secure: false, // Match your loginStudent setting (note: secure expects a boolean, not a string)
+      sameSite: "lax",
+    });
+
+    logger.info("Student logged out", {
+      studentId: req.user?.id,
+    });
+
+    return res.status(200).json({
+      success: true,
+      message: "Logged out successfully",
+    });
+  } catch (error) {
+    logger.error("Error in logout student", {
+      error: error.message,
+    });
+    return res.status(500).json({
+      message: error.message,
+    });
+  }
+};
+
+
+
 //Get profile
 export const getProfile = async (req,res) => {
   try{
@@ -243,3 +272,4 @@ export const getProfile = async (req,res) => {
 
   }
 }
+
