@@ -68,6 +68,6 @@ backend-test:
     - name: Run backend tests
       run: npm test
       env:
-        MONGO_URI: ${{ secrets.MONGO_URL }}
+        MONGO_URL: ${{ secrets.MONGO_URL }}
         JWT_SECRET: ${{ secrets.JWT_SECRET }}
         NODE_ENV: test 
