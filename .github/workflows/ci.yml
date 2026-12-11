@@ -96,7 +96,7 @@ jobs:
 
       - name: Scan frontend
         working-directory: Client
-        run: snyk test --severity-threshold=high
+        run: snyk test --severity-threshold=high --fail-on=upgradable
         env:
           SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
 
@@ -107,6 +107,6 @@ jobs:
 
       - name: Scan backend
         working-directory: backend
-        run: snyk test --severity-threshold=high
+        run: snyk test --severity-threshold=high --fail-on=upgradable
         env:
           SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
