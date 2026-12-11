@@ -17,3 +17,16 @@ export const closeTestDB=async()=>{
     await mongoose.disconnect(); 
     console.log("Test database disconnected ... "); 
 } 
+
+// Connect to MongoDB test database 
+
+export const connectTestDB=async()=>{
+    const mongoURL=process.env.MONGO_URL; 
+    if(!mongoURL){
+        throw new Error("MONGO_URL is Missing"); 
+    } 
+    await mongoose.connect(mongoURL,{
+        serverSelectionTimeoutMS:10000
+    }) 
+    console.log("Test DataBase Connected ... "); 
+}
