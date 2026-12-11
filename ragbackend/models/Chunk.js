@@ -10,7 +10,17 @@ const chunkSchema = new mongoose.Schema({
         type:String, 
         required:true
     },
-    text:{\
-        
+    text:{
+        type:String,
+        required:true
+    },
+    embedding:{
+        type:[Number],
+        required:true
     }
-})
+}) 
+export default mongoose.model(
+    "Chunk",
+    chunkSchema,
+    "documentchunks"
+)
