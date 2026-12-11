@@ -1,12 +1,12 @@
 import mongoose from "mongoose"; 
 
-// Connect to test database 
-export const connectTestDB=async()=>{
-    await mongoose.connect(
-        "mongodb://127.0.0.1:27017/Testing"
-    ) 
-    console.log("Test Database Connected ... "); 
-} 
+// // Connect to test database 
+// export const connectTestDB=async()=>{
+//     await mongoose.connect(
+//         "mongodb://127.0.0.1:27017/Testing"
+//     ) 
+//     console.log("Test Database Connected ... "); 
+// } 
 
 // Clear Data 
 export const clearTestDB=async()=>{
