@@ -7,7 +7,8 @@ import connectDB from "./config/db.js";
 dotenv.config(); 
 const app=express(); 
 app.use(cors({
-    origin:"http://localhost://5173" 
+    origin:"http://localhost:5173" ,
+    credentials:true
 })) 
 app.use(express.json()); 
 
