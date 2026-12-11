@@ -95,3 +95,15 @@
 {"level":"info","message":"Student Updated","studentId":"6b17f63b33669afe0e82066c","timestamp":"2026-12-08T12:21:15.675Z"}
 {"level":"info","message":"Student Added","studentId":"6b17f63b33669afe0e82066d","timestamp":"2026-12-08T12:21:15.943Z"}
 {"level":"info","message":"Student Deleted","studentId":"6b17f63b33669afe0e82066d","timestamp":"2026-12-08T12:21:16.048Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-11T07:09:35.794Z"}
+{"level":"info","message":"Student Added","studentId":"6b1ba1af92872a7af0a8d6ac","timestamp":"2026-12-11T07:09:35.906Z"}
+{"level":"info","message":"Student Added","studentId":"6b1ba1af92872a7af0a8d6ad","timestamp":"2026-12-11T07:09:35.978Z"}
+{"level":"info","message":"Student Updated","studentId":"6b1ba1af92872a7af0a8d6ad","timestamp":"2026-12-11T07:09:35.987Z"}
+{"level":"info","message":"Student Added","studentId":"6b1ba1b092872a7af0a8d6ae","timestamp":"2026-12-11T07:09:36.064Z"}
+{"level":"info","message":"Student Deleted","studentId":"6b1ba1b092872a7af0a8d6ae","timestamp":"2026-12-11T07:09:36.071Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-11T07:12:52.927Z"}
+{"level":"info","message":"Student Added","studentId":"6b1ba275088526d27470c9f7","timestamp":"2026-12-11T07:12:53.028Z"}
+{"level":"info","message":"Student Added","studentId":"6b1ba275088526d27470c9f8","timestamp":"2026-12-11T07:12:53.107Z"}
+{"level":"info","message":"Student Updated","studentId":"6b1ba275088526d27470c9f8","timestamp":"2026-12-11T07:12:53.118Z"}
+{"level":"info","message":"Student Added","studentId":"6b1ba275088526d27470c9f9","timestamp":"2026-12-11T07:12:53.190Z"}
+{"level":"info","message":"Student Deleted","studentId":"6b1ba275088526d27470c9f9","timestamp":"2026-12-11T07:12:53.196Z"}

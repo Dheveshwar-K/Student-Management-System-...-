@@ -1,107 +1,63 @@
+import fs from "node:fs";
+import path from "node:path";
 import mongoose from "mongoose";
+import { MongoMemoryServer } from "mongodb-memory-server";
 
-// Connect to MongoDB test database
-export const connectTestDB = async () => {
+let mongoServer;
 
-  const mongoURL = process.env.MONGO_URL;
-
-  if (!mongoURL) {
-    throw new Error("MONGO_URL is missing");
+function findSystemMongod() {
+  if (process.env.MONGOMS_SYSTEM_BINARY && fs.existsSync(process.env.MONGOMS_SYSTEM_BINARY)) {
+    return process.env.MONGOMS_SYSTEM_BINARY;
   }
 
-  await mongoose.connect(mongoURL, {
-    serverSelectionTimeoutMS: 10000
-  });
+  // Use a locally installed signed mongod.exe on Windows when available
+  // (avoids Application Control blocking downloaded cache binaries).
+  if (process.platform === "win32") {
+    const mongoRoot = "C:\\Program Files\\MongoDB\\Server";
+    if (fs.existsSync(mongoRoot)) {
+      const versions = fs.readdirSync(mongoRoot).sort().reverse();
+      for (const ver of versions) {
+        const candidate = path.join(mongoRoot, ver, "bin", "mongod.exe");
+        if (fs.existsSync(candidate)) {
+          return candidate;
+        }
+      }
+    }
+  }
 
+  return undefined;
+}
+
+// Connect to isolated in-memory MongoDB test database
+export const connectTestDB = async () => {
+  const systemBinary = findSystemMongod();
+  const options = systemBinary ? { binary: { systemBinary } } : {};
+
+  mongoServer = await MongoMemoryServer.create(options);
+  const mongoURI = mongoServer.getUri();
+
+  await mongoose.connect(mongoURI);
   console.log("Test database connected");
 };
 
 // Clear test data before each test
 export const clearTestDB = async () => {
-  await mongoose.connection.dropDatabase();
+  if (mongoose.connection.readyState === 1) {
+    const collections = mongoose.connection.collections;
+    for (const key of Object.keys(collections)) {
+      await collections[key].deleteMany({});
+    }
+  }
 };
 
-// Disconnect after all tests
+// Disconnect and stop in-memory MongoDB after all tests
 export const closeTestDB = async () => {
-  await mongoose.disconnect();
+  if (mongoose.connection.readyState !== 0) {
+    await mongoose.disconnect();
+  }
+  if (mongoServer) {
+    await mongoServer.stop();
+    mongoServer = undefined;
+  }
   console.log("Test database disconnected");
 };
-import request from "supertest";
-import app from "../app.js";
-import {
-  connectTestDB,
-  clearTestDB,
-  closeTestDB
-} from "./setup.js";
-
-beforeAll(async () => {await connectTestDB();});
-beforeEach(async () => {await clearTestDB();});
-afterAll(async () => {await closeTestDB();});
-
-describe("Student API Testing", () => {
-//test case 1
-  test("GET students", async () => {
-
-    const response = await request(app)
-      .get("/api/students");
-
-    expect(response.statusCode).toBe(200);
-});
-//test case 2
-test("POST student", async () => {
-    const newStudent = {
-      name: "pratho",
-      email: "pratho@gmail.com",
-      department: "CSE",
-      age: 22,
-      password: "password123",
-      imageUrl: "http://example.com/image.jpg",
-      imagePublicId: "image123"
-    };
-    const response = await request(app)
-    .post("/api/students")
-    .send(newStudent);
-
-    expect(response.statusCode).toBe(201);
-    expect(response.body.message).toBe("Student created successfully");
-  })
-
-  //test case 3
-  
-test("put student", async () => {
-    const newStudent = {
-      name: "pratho",
-      email: "pratho@gmail.com",
-      department: "CSE",
-      age: 22,
-      password: "password123",
-      imageUrl: "http://example.com/image.jpg",
-      imagePublicId: "image123"
-    };
-
-    const response = await request(app)
-    .post("/api/students")
-    .send(newStudent);
-
-    let studentId=response.body.student._id;
-
-        const updatedStudent = {
-      name: "sri",
-      email: "sri@gmail.com",
-      department: "CSBS",
-      age: 32,
-      password: "password",
-      imageUrl: "http://example.com/image.jpg",
-      imagePublicId: "image123"
-        }
-
-        //update student
-        const respons=await request(app)
-        .put(`/api/students/${studentId}`)
-        .send(updatedStudent)
-
-    expect(respons.statusCode).toBe(200);
-    
-  })
-
-}); 
