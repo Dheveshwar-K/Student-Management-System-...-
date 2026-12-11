@@ -1,32 +1,107 @@
-import mongoose from "mongoose"; 
+import mongoose from "mongoose";
 
-// // Connect to test database 
-// export const connectTestDB=async()=>{
-//     await mongoose.connect(
-//         "mongodb://127.0.0.1:27017/Testing"
-//     ) 
-//     console.log("Test Database Connected ... "); 
-// } 
+// Connect to MongoDB test database
+export const connectTestDB = async () => {
 
-// Clear Data 
-export const clearTestDB=async()=>{
-    await mongoose.connection.dropDatabase(); 
-} 
-// Disconnect after testing 
-export const closeTestDB=async()=>{
-    await mongoose.disconnect(); 
-    console.log("Test database disconnected ... "); 
-} 
+  const mongoURL = process.env.MONGO_URL;
 
-// Connect to MongoDB test database 
+  if (!mongoURL) {
+    throw new Error("MONGO_URL is missing");
+  }
 
-export const connectTestDB=async()=>{
-    const mongoURL=process.env.MONGO_URL; 
-    if(!mongoURL){
-        throw new Error("MONGO_URL is Missing"); 
-    } 
-    await mongoose.connect(mongoURL,{
-        serverSelectionTimeoutMS:10000
-    }) 
-    console.log("Test DataBase Connected ... "); 
-}
+  await mongoose.connect(mongoURL, {
+    serverSelectionTimeoutMS: 10000
+  });
+
+  console.log("Test database connected");
+};
+
+// Clear test data before each test
+export const clearTestDB = async () => {
+  await mongoose.connection.dropDatabase();
+};
+
+// Disconnect after all tests
+export const closeTestDB = async () => {
+  await mongoose.disconnect();
+  console.log("Test database disconnected");
+};
+import request from "supertest";
+import app from "../app.js";
+import {
+  connectTestDB,
+  clearTestDB,
+  closeTestDB
+} from "./setup.js";
+
+beforeAll(async () => {await connectTestDB();});
+beforeEach(async () => {await clearTestDB();});
+afterAll(async () => {await closeTestDB();});
+
+describe("Student API Testing", () => {
+//test case 1
+  test("GET students", async () => {
+
+    const response = await request(app)
+      .get("/api/students");
+
+    expect(response.statusCode).toBe(200);
+});
+//test case 2
+test("POST student", async () => {
+    const newStudent = {
+      name: "pratho",
+      email: "pratho@gmail.com",
+      department: "CSE",
+      age: 22,
+      password: "password123",
+      imageUrl: "http://example.com/image.jpg",
+      imagePublicId: "image123"
+    };
+    const response = await request(app)
+    .post("/api/students")
+    .send(newStudent);
+
+    expect(response.statusCode).toBe(201);
+    expect(response.body.message).toBe("Student created successfully");
+  })
+
+  //test case 3
+  
+test("put student", async () => {
+    const newStudent = {
+      name: "pratho",
+      email: "pratho@gmail.com",
+      department: "CSE",
+      age: 22,
+      password: "password123",
+      imageUrl: "http://example.com/image.jpg",
+      imagePublicId: "image123"
+    };
+
+    const response = await request(app)
+    .post("/api/students")
+    .send(newStudent);
+
+    let studentId=response.body.student._id;
+
+        const updatedStudent = {
+      name: "sri",
+      email: "sri@gmail.com",
+      department: "CSBS",
+      age: 32,
+      password: "password",
+      imageUrl: "http://example.com/image.jpg",
+      imagePublicId: "image123"
+        }
+
+        //update student
+        const respons=await request(app)
+        .put(`/api/students/${studentId}`)
+        .send(updatedStudent)
+
+    expect(respons.statusCode).toBe(200);
+    
+  })
+
+}); 
