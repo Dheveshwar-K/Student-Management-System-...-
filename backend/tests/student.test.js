@@ -1,6 +1,14 @@
+import { jest } from "@jest/globals";
 import request from "supertest";
-import app from "../app.js";
 import { connectTestDB, clearTestDB, closeTestDB } from "./setup.js";
+
+// 1. Register the mock BEFORE importing app.js
+jest.unstable_mockModule("sanitize-html", () => ({
+  default: (dirty) => (typeof dirty === "string" ? dirty.replace(/<[^>]*>?/gm, "") : dirty),
+}));
+
+// 2. Dynamically import app AFTER the mock is in place
+const { default: app } = await import("../app.js");
 
 // Runs before all tests
 beforeAll(async () => {

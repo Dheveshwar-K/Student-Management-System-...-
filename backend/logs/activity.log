@@ -113,3 +113,9 @@
 {"level":"info","message":"Student Updated","studentId":"6b1bb4c119fc51d09f99aad4","timestamp":"2026-12-11T08:30:57.700Z"}
 {"level":"info","message":"Student Added","studentId":"6b1bb4c119fc51d09f99aad5","timestamp":"2026-12-11T08:30:57.854Z"}
 {"level":"info","message":"Student Deleted","studentId":"6b1bb4c119fc51d09f99aad5","timestamp":"2026-12-11T08:30:57.861Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-11T09:28:11.158Z"}
+{"level":"info","message":"Student Added","studentId":"6b1bc22bfacc9305bf79f57a","timestamp":"2026-12-11T09:28:11.254Z"}
+{"level":"info","message":"Student Added","studentId":"6b1bc22bfacc9305bf79f57b","timestamp":"2026-12-11T09:28:11.318Z"}
+{"level":"info","message":"Student Updated","studentId":"6b1bc22bfacc9305bf79f57b","timestamp":"2026-12-11T09:28:11.326Z"}
+{"level":"info","message":"Student Added","studentId":"6b1bc22bfacc9305bf79f57c","timestamp":"2026-12-11T09:28:11.393Z"}
+{"level":"info","message":"Student Deleted","studentId":"6b1bc22bfacc9305bf79f57c","timestamp":"2026-12-11T09:28:11.397Z"}
