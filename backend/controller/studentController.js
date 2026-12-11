@@ -15,6 +15,7 @@ export const getStudents = async (req, res) => {
      error:err.message ,
      email:req.body.email
     })
+    // res.status(500).json({ message: err.message }); 
     res.status(500).json({ message: err.message });
   }
 };
