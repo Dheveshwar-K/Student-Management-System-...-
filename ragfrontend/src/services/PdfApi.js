@@ -1,8 +1,9 @@
 import axios from "axios";
 
+const apibaseurl=import.meta.env.VITE_BACKEND_URL; 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api/documents"
-});
+  baseURL: apibaseurl
+}); 
 
 // Upload PDF
 export const uploadPDF = (file) => {
@@ -22,5 +23,4 @@ export const askQuestion = (question, documentId) => {
     question,
     documentId
   });
-
-};
+}; 

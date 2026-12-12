@@ -10,10 +10,11 @@ dns.setServers(["8.8.8.8", "8.8.4.4"]);
 
 import "dotenv/config";
 
-const app=express(); 
+const app=express();  
+const frontendurl=process.env.FRONTEND_URL; 
 app.use(cors({
-    origin:"http://localhost:5173" ,
-    credentials:true
+    origin:frontendurl,
+    credentials:true 
 })) 
 app.use(express.json()); 
 
