@@ -24,6 +24,8 @@ export const generateAnswer = async (question, context) => {
     model: "gemini-3.5-flash-lite",
     contents: `
       Answer using only the following document information.
+      The question may be poorly phrased or contain typos.
+      Infer the likely intended question before answering.
       Document:
       ${context}
       Question:
